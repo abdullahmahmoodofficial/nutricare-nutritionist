@@ -1,0 +1,147 @@
+<!doctype html>
+<!--
+  NutriCare Nutrition Clinic — Website #13 of the 100 Websites Challenge
+  Built by Abdullah Mahmood. See README.md for details.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Diet Plans &amp; Prices — NutriCare Nutrition Clinic | #13</title>
+<meta name="description" content="Diet plans at NutriCare Nutrition Clinic, Lahore — weight loss, weight gain, diabetes-friendly, wellness, sports and family plans, with clear prices in rupees." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div class="emergency-strip">
+  <div class="wrap">
+    <span><span class="pulse"></span>&nbsp; <b>New here?</b> Your first BMI &amp; body-composition check is free with any consultation.</span>
+    <span>Call: <a href="tel:+923009876543">0300 987 6543</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="NutriCare Nutrition Clinic home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M5 19C5 10 11 4 20 4c0 9-6 15-15 15Z" fill="#fff"/><path d="M5 19C9 15 13 11 17 8" stroke="#0d7a52" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </span>
+      <span><b>NutriCare</b><small>NUTRITION CLINIC</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html" data-page="index">Home</a>
+      <a href="plans.html" data-page="plans" class="active">Diet Plans</a>
+      <a href="consultation.html" data-page="consultation">Consultation</a>
+      <a href="booking.html" data-page="booking">Booking</a>
+      <a href="about.html" data-page="about">About</a>
+      <a href="contact.html" data-page="contact">Contact</a>
+    </nav>
+    <span class="challenge-tag">100 WEBSITES CHALLENGE · #13</span>
+    <a class="btn btn-primary" href="booking.html">Book Consultation</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  </div>
+</header>
+
+
+<main id="top">
+<div class="page-hero"><div class="wrap"><span class="chip">Diet Plans</span><h1>A plan for your goal — built around your food</h1><p class="lead">Six diet plans, each personalised to your body, your routine and your favourite desi dishes. Filter by your goal below.</p></div></div>
+<!-- PLANS -->
+<section class="block" id="plans">
+  <div class="wrap">
+    <div class="vax-banner">
+      <img src="assets/img/img-05.jpg" alt="A fresh, colourful salad bowl with vegetables and greens" />
+      <div class="overlay"><div><h3>Every plan is personal — never a photocopy.</h3><p>Your nutritionist builds your plan from your assessment, your health history and the food you actually eat.</p></div></div>
+    </div>
+    <div class="sec-head">
+      <span class="chip">Our Diet Plans</span>
+      <h2>Six plans, one goal: food that works for you</h2>
+      <p>Every plan includes a personalised meal chart, portion guide and weekly WhatsApp follow-up — with clear prices before you start.</p>
+    </div>
+    <div class="filter-bar" role="group" aria-label="Filter diet plans by goal">
+      <span class="filter-label">Show plans for:</span>
+      <button type="button" class="filter-btn active" data-filter="all">All plans</button>
+      <button type="button" class="filter-btn" data-filter="loss">⚖️ Lose weight</button>
+      <button type="button" class="filter-btn" data-filter="gain">💪 Gain weight</button>
+      <button type="button" class="filter-btn" data-filter="health">🩺 Health conditions</button>
+      <button type="button" class="filter-btn" data-filter="fitness">🏃 Fitness &amp; family</button>
+    </div>
+    <p class="filter-note" id="filterNote">Showing all 6 diet plans — prices are shown before you start.</p>
+    <div class="svc-grid" id="svcGrid">
+      <article class="svc" data-goals="loss health">
+        <div class="icon"><span style="font-size:26px" aria-hidden="true">⚖️</span></div>
+        <h3>Weight Loss Plan</h3>
+        <p>Steady, sustainable fat loss — 2–4 kg a month — with full desi meals, not starvation or fad diets.</p>
+        <ul><li>Personalised calorie &amp; portion plan</li><li>Desi meal chart: roti, daal, sabzi included</li><li>Weekly weigh-in &amp; plan adjustments</li></ul>
+        <div class="price">Rs. 5,000 / month</div>
+      </article>
+      <article class="svc amber" data-goals="gain">
+        <div class="icon"><span style="font-size:26px" aria-hidden="true">💪</span></div>
+        <h3>Weight Gain Plan</h3>
+        <p>Healthy weight gain with calorie-dense, nutritious meals — built for fast metabolisms and underweight clients.</p>
+        <ul><li>High-energy meal chart with healthy fats</li><li>Protein targets for lean muscle</li><li>Monthly progress &amp; body-composition check</li></ul>
+        <div class="price">Rs. 4,500 / month</div>
+      </article>
+      <article class="svc" data-goals="health loss">
+        <div class="icon"><span style="font-size:26px" aria-hidden="true">🩺</span></div>
+        <h3>Diabetes-Friendly Plan</h3>
+        <p>Meals that keep blood sugar steady — carb counting made simple, with foods you already buy at the bazaar.</p>
+        <ul><li>Low-GI meal chart with portion guide</li><li>Sugar-level tracking support</li><li>Works alongside your doctor's treatment</li></ul>
+        <div class="price">Rs. 6,000 / month</div>
+      </article>
+      <article class="svc" data-goals="health">
+        <div class="icon"><span style="font-size:26px" aria-hidden="true">🌿</span></div>
+        <h3>General Wellness Plan</h3>
+        <p>Balanced eating for energy, better sleep and a stronger immune system — for anyone who wants to eat better, full stop.</p>
+        <ul><li>Balanced daily meal chart</li><li>Hydration &amp; habit coaching</li><li>Seasonal food &amp; shopping guidance</li></ul>
+        <div class="price">Rs. 3,500 / month</div>
+      </article>
+      <article class="svc amber" data-goals="fitness gain">
+        <div class="icon"><span style="font-size:26px" aria-hidden="true">🏃</span></div>
+        <h3>Sports Performance Plan</h3>
+        <p>Fuel for training and recovery — meal timing, protein targets and hydration built around your sport and schedule.</p>
+        <ul><li>Pre- &amp; post-workout meal plans</li><li>Protein &amp; hydration targets</li><li>Competition-week nutrition support</li></ul>
+        <div class="price">Rs. 7,500 / month</div>
+      </article>
+      <article class="svc" data-goals="fitness health">
+        <div class="icon"><span style="font-size:26px" aria-hidden="true">👨‍👩‍👧‍👦</span></div>
+        <h3>Family Nutrition Plan</h3>
+        <p>One plan for the whole household — kids, parents and grandparents eating well together, with one shopping list.</p>
+        <ul><li>Family meal chart for up to 5 members</li><li>Kids' lunchbox &amp; snack ideas</li><li>One shared shopping list, one budget</li></ul>
+        <div class="price">Rs. 9,000 / month</div>
+      </article>
+    </div>
+    <p style="margin-top:26px;text-align:center"><a class="btn btn-primary" href="booking.html">Book a Consultation →</a> <a class="btn btn-ghost" href="consultation.html" style="margin-left:8px">How Consultations Work</a></p>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>NutriCare Nutrition Clinic</h4>
+        <p>Personal diet plans and one-to-one nutrition consultations in Lahore. Eat well, live well.</p>
+        <p style="margin-top:14px"><b style="color:#fff">Call us:</b><br /><a href="tel:+923009876543" style="display:inline;font-size:19px;font-weight:800;color:#fff">0300 987 6543</a></p>
+      </div>
+      <div><h4>Diet Plans</h4>
+        <a href="plans.html">Weight Loss</a><a href="plans.html">Weight Gain</a><a href="plans.html">Diabetes-Friendly</a><a href="plans.html">General Wellness</a><a href="plans.html">Sports Performance</a>
+      </div>
+      <div><h4>Clinic</h4>
+        <a href="about.html">Meet Our Nutritionists</a><a href="about.html">Coaching Packages</a><a href="booking.html">Book Consultation</a><a href="contact.html">Hours &amp; Location</a>
+      </div>
+      <div><h4>Contact</h4>
+        <a href="tel:+923009876543">0300 987 6543</a><a href="mailto:hello@nutricare.pk">hello@nutricare.pk</a><a href="contact.html">Johar Town, Lahore</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 NutriCare Nutrition Clinic. All rights reserved.</span>
+      <span>Website #13 — 100 Websites Challenge · Built by Abdullah Mahmood</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>

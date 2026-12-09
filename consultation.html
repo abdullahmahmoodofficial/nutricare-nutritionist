@@ -1,0 +1,140 @@
+<!doctype html>
+<!--
+  NutriCare Nutrition Clinic — Website #13 of the 100 Websites Challenge
+  Built by Abdullah Mahmood. See README.md for details.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Consultation &amp; BMI Checker — NutriCare Nutrition Clinic | #13</title>
+<meta name="description" content="How a NutriCare consultation works — in-clinic or video — with fees in rupees and a free BMI checker that suggests the right diet plan." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div class="emergency-strip">
+  <div class="wrap">
+    <span><span class="pulse"></span>&nbsp; <b>New here?</b> Your first BMI &amp; body-composition check is free with any consultation.</span>
+    <span>Call: <a href="tel:+923009876543">0300 987 6543</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="NutriCare Nutrition Clinic home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M5 19C5 10 11 4 20 4c0 9-6 15-15 15Z" fill="#fff"/><path d="M5 19C9 15 13 11 17 8" stroke="#0d7a52" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </span>
+      <span><b>NutriCare</b><small>NUTRITION CLINIC</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html" data-page="index">Home</a>
+      <a href="plans.html" data-page="plans">Diet Plans</a>
+      <a href="consultation.html" data-page="consultation" class="active">Consultation</a>
+      <a href="booking.html" data-page="booking">Booking</a>
+      <a href="about.html" data-page="about">About</a>
+      <a href="contact.html" data-page="contact">Contact</a>
+    </nav>
+    <span class="challenge-tag">100 WEBSITES CHALLENGE · #13</span>
+    <a class="btn btn-primary" href="booking.html">Book Consultation</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  </div>
+</header>
+
+
+<main id="top">
+<div class="page-hero"><div class="wrap"><span class="chip">Consultation</span><h1>Your first visit, step by step</h1><p class="lead">In-clinic in Johar Town or on video from home — the same careful assessment, the same personal plan. Video consultations save Rs. 500.</p></div></div>
+<!-- HOW IT WORKS -->
+<section class="block" id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="chip">How It Works</span>
+      <h2>From first hello to your personal plan</h2>
+      <p>Four simple steps — most clients leave their first visit with a plan in hand.</p>
+    </div>
+    <div class="steps" aria-label="How a consultation works">
+      <div class="step"><b>1</b><span><strong>Book in under a minute</strong><small>Pick your goal, nutritionist, date and time — in-clinic or on video.</small></span></div>
+      <div class="step"><b>2</b><span><strong>Full assessment</strong><small>BMI &amp; body-composition check, health history and a chat about how you eat now.</small></span></div>
+      <div class="step"><b>3</b><span><strong>Your personal plan</strong><small>A meal chart built around your routine, budget and favourite desi dishes.</small></span></div>
+      <div class="step"><b>4</b><span><strong>Weekly follow-ups</strong><small>WhatsApp check-ins, weigh-ins and plan adjustments until the goal is reached.</small></span></div>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Consultation fees">
+      <button type="button" id="tabClinic" class="active" role="tab" aria-selected="true">🏥 In-Clinic — Johar Town</button>
+      <button type="button" id="tabOnline" role="tab" aria-selected="false">💻 Online — Video Call</button>
+    </div>
+
+    <div id="feeClinic">
+      <table class="vax-table">
+        <tr><th>Consultation</th><th>What it includes</th><th>Fee</th></tr>
+        <tr><td>First Consultation</td><td>45 minutes · BMI &amp; body-composition check, health history, goal setting, sample day meal plan</td><td><b>Rs. 2,000</b></td></tr>
+        <tr><td>Follow-up Consultation</td><td>20 minutes · progress review, weigh-in, plan adjustments</td><td><b>Rs. 1,000</b></td></tr>
+        <tr><td>Diet Plan Review</td><td>30 minutes · bring your current diet — we review it and rebuild it properly</td><td><b>Rs. 1,500</b></td></tr>
+        <tr><td>Full Assessment + Custom Plan</td><td>60 minutes · complete assessment plus a full personalised monthly diet plan</td><td><b>Rs. 3,500</b></td></tr>
+      </table>
+      <p class="vax-note">💡 Every first consultation includes a free BMI &amp; body-composition check. Video consultations are Rs. 500 less — same nutritionist, same plan, from home.</p>
+    </div>
+    <div id="feeOnline" hidden>
+      <table class="vax-table">
+        <tr><th>Consultation</th><th>What it includes</th><th>Fee</th></tr>
+        <tr><td>First Video Consultation</td><td>45 minutes on video · health history, goal setting, sample day meal plan (BMI check needs your own scale)</td><td><b>Rs. 1,500</b></td></tr>
+        <tr><td>Follow-up Video Call</td><td>20 minutes · progress review and plan adjustments</td><td><b>Rs. 500</b></td></tr>
+        <tr><td>Diet Plan Review (Video)</td><td>30 minutes · share your current diet, we review and rebuild it</td><td><b>Rs. 1,000</b></td></tr>
+        <tr><td>Full Assessment + Custom Plan (Video)</td><td>60 minutes · complete assessment plus a full personalised monthly diet plan</td><td><b>Rs. 3,000</b></td></tr>
+      </table>
+      <p class="vax-note">💡 Video consultations run on WhatsApp or Google Meet — we send the link after booking. Your plan is delivered on WhatsApp the same day.</p>
+    </div>
+  </div>
+</section>
+<!-- BMI CHECKER -->
+<section class="block alt" id="bmi">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="chip">Free Tool</span>
+      <h2>Check your BMI — and find your plan</h2>
+      <p>Enter your height and weight. We will show your BMI category and suggest the diet plan that fits best.</p>
+    </div>
+    <div class="checker panel">
+      <form id="bmiForm" class="f-grid" novalidate>
+        <div><label class="fl" for="bmiHeight">Height (cm) *</label><input id="bmiHeight" type="number" min="100" max="250" inputmode="numeric" placeholder="e.g. 170" /></div>
+        <div><label class="fl" for="bmiWeight">Weight (kg) *</label><input id="bmiWeight" type="number" min="20" max="300" inputmode="numeric" placeholder="e.g. 75" /></div>
+        <div class="full"><button class="btn btn-primary" type="submit">Check My BMI →</button></div>
+      </form>
+      <div class="success" id="bmiResult" role="status"></div>
+    </div>
+    <p style="margin-top:22px;text-align:center"><a class="btn btn-primary" href="booking.html">Book a Consultation →</a> <a class="btn btn-ghost" href="plans.html" style="margin-left:8px">See All Diet Plans</a></p>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>NutriCare Nutrition Clinic</h4>
+        <p>Personal diet plans and one-to-one nutrition consultations in Lahore. Eat well, live well.</p>
+        <p style="margin-top:14px"><b style="color:#fff">Call us:</b><br /><a href="tel:+923009876543" style="display:inline;font-size:19px;font-weight:800;color:#fff">0300 987 6543</a></p>
+      </div>
+      <div><h4>Diet Plans</h4>
+        <a href="plans.html">Weight Loss</a><a href="plans.html">Weight Gain</a><a href="plans.html">Diabetes-Friendly</a><a href="plans.html">General Wellness</a><a href="plans.html">Sports Performance</a>
+      </div>
+      <div><h4>Clinic</h4>
+        <a href="about.html">Meet Our Nutritionists</a><a href="about.html">Coaching Packages</a><a href="booking.html">Book Consultation</a><a href="contact.html">Hours &amp; Location</a>
+      </div>
+      <div><h4>Contact</h4>
+        <a href="tel:+923009876543">0300 987 6543</a><a href="mailto:hello@nutricare.pk">hello@nutricare.pk</a><a href="contact.html">Johar Town, Lahore</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 NutriCare Nutrition Clinic. All rights reserved.</span>
+      <span>Website #13 — 100 Websites Challenge · Built by Abdullah Mahmood</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>

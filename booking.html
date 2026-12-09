@@ -1,0 +1,174 @@
+<!doctype html>
+<!--
+  NutriCare Nutrition Clinic — Website #13 of the 100 Websites Challenge
+  Built by Abdullah Mahmood. See README.md for details.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Book a Consultation — NutriCare Nutrition Clinic | #13</title>
+<meta name="description" content="Book a nutrition consultation in under a minute at NutriCare Nutrition Clinic, Lahore — pick your goal, consultation and diet plan, see the cost live, get a booking reference and WhatsApp confirmation." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div class="emergency-strip">
+  <div class="wrap">
+    <span><span class="pulse"></span>&nbsp; <b>New here?</b> Your first BMI &amp; body-composition check is free with any consultation.</span>
+    <span>Call: <a href="tel:+923009876543">0300 987 6543</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="NutriCare Nutrition Clinic home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M5 19C5 10 11 4 20 4c0 9-6 15-15 15Z" fill="#fff"/><path d="M5 19C9 15 13 11 17 8" stroke="#0d7a52" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </span>
+      <span><b>NutriCare</b><small>NUTRITION CLINIC</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html" data-page="index">Home</a>
+      <a href="plans.html" data-page="plans">Diet Plans</a>
+      <a href="consultation.html" data-page="consultation">Consultation</a>
+      <a href="booking.html" data-page="booking" class="active">Booking</a>
+      <a href="about.html" data-page="about">About</a>
+      <a href="contact.html" data-page="contact">Contact</a>
+    </nav>
+    <span class="challenge-tag">100 WEBSITES CHALLENGE · #13</span>
+    <a class="btn btn-primary" href="booking.html">Book Consultation</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  </div>
+</header>
+
+
+<main id="top">
+<div class="page-hero"><div class="wrap"><span class="chip">Book a Consultation</span><h1>Book your consultation in under a minute</h1><p class="lead">Pick your goal, consultation and diet plan — you will see the estimated cost instantly, get a booking reference, and we confirm every booking with a call or SMS.</p></div></div>
+<!-- BOOKING -->
+<section class="block alt" id="book">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="chip">Book a Consultation</span>
+      <h2>Book your consultation in under a minute</h2>
+      <p>Pick your goal, consultation and diet plan — you'll see the estimated cost instantly. We confirm every booking with a call or SMS.</p>
+    </div>
+    <div class="steps" aria-label="How booking works">
+      <div class="step"><b>1</b><span><strong>Pick goal &amp; consultation</strong><small>Weight loss, diabetes care, sports — with a clear price in rupees.</small></span></div>
+      <div class="step"><b>2</b><span><strong>Choose nutritionist, date &amp; time</strong><small>Add a diet plan and see the estimated cost update live.</small></span></div>
+      <div class="step"><b>3</b><span><strong>Confirm &amp; get your reference</strong><small>We call or SMS to confirm — or tap WhatsApp to send it instantly.</small></span></div>
+    </div>
+    <div class="book-grid">
+      <form class="panel" id="bookForm" novalidate>
+        <h3>Consultation details</h3>
+        <p class="sub">Fields marked * are required. Video consultations save Rs. 500 — same nutritionist, same plan, from home.</p>
+        <div class="f-grid">
+          <div class="full">
+            <label class="fl">Your goal *</label>
+            <div class="pet-pick" id="goalPick">
+              <button type="button" class="active" data-goal="Weight Loss">⚖️ Weight Loss</button>
+              <button type="button" data-goal="Weight Gain">💪 Weight Gain</button>
+              <button type="button" data-goal="Diabetes Care">🩺 Diabetes Care</button>
+              <button type="button" data-goal="General Wellness">🌿 Wellness</button>
+              <button type="button" data-goal="Sports Nutrition">🏃 Sports</button>
+              <button type="button" data-goal="Family Nutrition">👨‍👩‍👧‍👦 Family</button>
+            </div>
+          </div>
+          <div><label class="fl" for="clientName">Your name *</label><input id="clientName" required placeholder="e.g. Ali Hassan" /></div>
+          <div><label class="fl" for="phone">Mobile number *</label><input id="phone" required inputmode="tel" placeholder="03XX XXXXXXX" /></div>
+          <div><label class="fl" for="consult">Consultation *</label>
+            <select id="consult">
+              <option value="2000" data-label="First Consultation">First Consultation — Rs. 2,000</option>
+              <option value="1000" data-label="Follow-up Consultation">Follow-up Consultation — Rs. 1,000</option>
+              <option value="1500" data-label="Diet Plan Review">Diet Plan Review — Rs. 1,500</option>
+              <option value="3500" data-label="Full Assessment + Custom Plan">Full Assessment + Custom Plan — Rs. 3,500</option>
+            </select>
+          </div>
+          <div><label class="fl" for="planAdd">Add a diet plan (optional)</label>
+            <select id="planAdd">
+              <option value="0" data-label="No diet plan yet">No diet plan yet — Rs. 0</option>
+              <option value="5000" data-label="Weight Loss Plan">Weight Loss Plan — Rs. 5,000 / month</option>
+              <option value="4500" data-label="Weight Gain Plan">Weight Gain Plan — Rs. 4,500 / month</option>
+              <option value="6000" data-label="Diabetes-Friendly Plan">Diabetes-Friendly Plan — Rs. 6,000 / month</option>
+              <option value="3500" data-label="General Wellness Plan">General Wellness Plan — Rs. 3,500 / month</option>
+              <option value="7500" data-label="Sports Performance Plan">Sports Performance Plan — Rs. 7,500 / month</option>
+              <option value="9000" data-label="Family Nutrition Plan">Family Nutrition Plan — Rs. 9,000 / month</option>
+            </select>
+          </div>
+          <div><label class="fl" for="nutri">Preferred nutritionist</label>
+            <select id="nutri">
+              <option>First available</option><option>Dt. Ayesha Rahman</option><option>Dt. Sana Iqbal</option><option>Dt. Mahnoor Khan</option>
+            </select>
+          </div>
+          <div><label class="fl" for="mode">Consultation mode</label>
+            <select id="mode">
+              <option value="0" data-label="In-clinic — Johar Town">In-clinic — Johar Town, Lahore</option>
+              <option value="-500" data-label="Video call (save Rs. 500)">Video call — save Rs. 500</option>
+            </select>
+          </div>
+          <div><label class="fl" for="date">Preferred date *</label><input type="date" id="date" required /></div>
+          <div><label class="fl" for="time">Preferred time *</label>
+            <select id="time">
+              <option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option><option>1:00 PM</option>
+              <option>3:00 PM</option><option>4:00 PM</option><option selected>5:00 PM</option>
+              <option>6:00 PM</option><option>7:00 PM</option>
+            </select>
+          </div>
+          <div class="full"><label class="fl" for="notes">Anything we should know? (health conditions, allergies, medicines)</label><textarea id="notes" rows="3" placeholder="e.g. Type 2 diabetes, on metformin, allergic to peanuts…"></textarea></div>
+        </div>
+        <button class="btn btn-primary" type="submit" style="margin-top:20px;width:100%;justify-content:center">Confirm Consultation Request →</button>
+        <div class="success" id="successBox" role="status"></div>
+        <p id="waWrap" hidden style="margin-top:14px"><a class="btn btn-primary" id="waLink" href="#" target="_blank" rel="noopener">Send booking on WhatsApp →</a></p>
+      </form>
+
+      <aside class="summary" aria-label="Booking summary">
+        <h3>Your visit summary</h3>
+        <div class="sum-row"><span>Goal</span><b id="sumGoal">Weight Loss</b></div>
+        <div class="sum-row"><span>Consultation</span><b id="sumConsult">First Consultation</b></div>
+        <div class="sum-row"><span>Diet plan</span><b id="sumPlan">No diet plan yet</b></div>
+        <div class="sum-row"><span>Nutritionist</span><b id="sumNutri">First available</b></div>
+        <div class="sum-row"><span>Mode</span><b id="sumMode">In-clinic — Johar Town</b></div>
+        <div class="sum-row"><span>Date</span><b id="sumDate">Select a date</b></div>
+        <div class="sum-row"><span>Time</span><b id="sumTime">5:00 PM</b></div>
+        <div class="sum-total"><span>Estimated cost</span><span id="sumTotal">Rs. 2,000</span></div>
+        <p style="font-size:13.5px;color:var(--muted);margin:10px 0 0">Estimate only — final cost is confirmed at booking, always before your consultation begins. Your first BMI &amp; body-composition check is <b>free</b> with any consultation.</p>
+        <hr style="border:0;border-top:1px dashed color-mix(in srgb, var(--teal) 30%, transparent);margin:18px 0" />
+        <h3 style="font-size:16px">Need help booking?</h3>
+        <p style="font-size:14.5px;margin:6px 0 12px">Call or WhatsApp the clinic and we'll book it for you.</p>
+        <a class="btn btn-ghost" href="tel:+923009876543" style="width:100%;justify-content:center">☎ 0300 987 6543</a>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>NutriCare Nutrition Clinic</h4>
+        <p>Personal diet plans and one-to-one nutrition consultations in Lahore. Eat well, live well.</p>
+        <p style="margin-top:14px"><b style="color:#fff">Call us:</b><br /><a href="tel:+923009876543" style="display:inline;font-size:19px;font-weight:800;color:#fff">0300 987 6543</a></p>
+      </div>
+      <div><h4>Diet Plans</h4>
+        <a href="plans.html">Weight Loss</a><a href="plans.html">Weight Gain</a><a href="plans.html">Diabetes-Friendly</a><a href="plans.html">General Wellness</a><a href="plans.html">Sports Performance</a>
+      </div>
+      <div><h4>Clinic</h4>
+        <a href="about.html">Meet Our Nutritionists</a><a href="about.html">Coaching Packages</a><a href="booking.html">Book Consultation</a><a href="contact.html">Hours &amp; Location</a>
+      </div>
+      <div><h4>Contact</h4>
+        <a href="tel:+923009876543">0300 987 6543</a><a href="mailto:hello@nutricare.pk">hello@nutricare.pk</a><a href="contact.html">Johar Town, Lahore</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 NutriCare Nutrition Clinic. All rights reserved.</span>
+      <span>Website #13 — 100 Websites Challenge · Built by Abdullah Mahmood</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>
